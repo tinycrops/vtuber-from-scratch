@@ -1,0 +1,4 @@
+interface:
+  display_name: "VTuber Benchmark Evolution"
+  short_description: "Track FPS as rig complexity grows"
+  default_prompt: "Use this skill to benchmark VTuber pipeline variants consistently and compare speed across complexity stages."
